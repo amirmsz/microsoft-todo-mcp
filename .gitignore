@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials, tokens & local state
+.env
+.env.*
+auth-record.json
+*token*
+*.bak
+state.json
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
