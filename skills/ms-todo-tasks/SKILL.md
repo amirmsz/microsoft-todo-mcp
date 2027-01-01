@@ -3,14 +3,14 @@ name: ms-todo-tasks
 description: Pull open tasks from the dedicated Microsoft To Do list "AI Tasks", plan and execute safe coding/research tasks, record completion summaries in the task body, and mark tasks completed while pausing before destructive or external actions.
 ---
 
-# Microsoft To Do — `AI Tasks` Execution Workflow
+# Microsoft To Do — `AI Tasks` Execution Workflow (Multi-AI Skill)
 
 Use this skill whenever the user asks to check, sync, or execute tasks from Microsoft To Do (e.g., *"Run my AI Tasks"*, *"Check Microsoft To Do"*, or *"Process open tasks in AI Tasks"*).
 
 ## Prerequisites
 
-- MCP server `microsoft-todo` configured in `~/.gemini/config/mcp_config.json` (`uvx --with "mcp<2" microsoft-todo-mcp-server`).
-- One-time interactive Microsoft OAuth sign-in completed (cached under `~/.config/microsoft-todo-mcp-server/`).
+- MCP server `microsoft-todo` configured in your AI client (`uvx --with "mcp<2" microsoft-todo-mcp-server`).
+- One-time interactive Microsoft OAuth sign-in completed (cached locally under `~/.config/microsoft-todo-mcp-server/`).
 
 ## Single-Command Workflow
 

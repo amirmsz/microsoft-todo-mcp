@@ -1,0 +1,3 @@
+[mcp_servers.microsoft-todo]
+command = "uvx"
+args = ["--with", "mcp<2", "microsoft-todo-mcp-server"]

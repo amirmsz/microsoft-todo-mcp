@@ -78,7 +78,7 @@ def main() -> int:
             {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {},
-                "clientInfo": {"name": "antigravity-ms-todo-verify", "version": "1.0"},
+                "clientInfo": {"name": "microsoft-todo-mcp-verify", "version": "1.0"},
             },
         )
         print("INIT_OK:", init.get("result", {}).get("serverInfo"))
@@ -106,8 +106,8 @@ def main() -> int:
             "create_task",
             {
                 "list_id": list_id,
-                "title": "Test Antigravity MCP Sync",
-                "body": "Initial verification note from Antigravity MCP setup.",
+                "title": "Test Microsoft To Do MCP Sync",
+                "body": "Initial verification note from microsoft-todo-mcp setup.",
             },
         )
         task_id = created["id"]
@@ -142,7 +142,7 @@ def main() -> int:
                 "list_id": list_id,
                 "task_id": task_id,
                 "body": (
-                    "Initial verification note from Antigravity MCP setup.\n\n"
+                    "Initial verification note from microsoft-todo-mcp setup.\n\n"
                     "[DONE] Verified list, task, note update, and subtask permissions."
                 ),
             },

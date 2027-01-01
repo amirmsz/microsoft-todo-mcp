@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "microsoft-todo": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--with", "mcp<2", "microsoft-todo-mcp-server"]
+    }
+  }
+}
